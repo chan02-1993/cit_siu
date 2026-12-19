@@ -9,3 +9,4 @@
 20261121 python 복습 중첩 반복문
 20261205 python 중첩 반복문 별찍기
 20261212 python list
+20261219 python set, dict
