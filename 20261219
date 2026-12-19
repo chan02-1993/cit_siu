@@ -1,0 +1,65 @@
+"nums = [5, -2, 7, 10, -3, -8, 11, 2, 4, -8, 9, 10]
+a = len(nums)-1
+numsleft = nums[a]
+print(numsleft)"
+"nums = [5, 2, 7, 10, 3, 8, 11, 2, 4, 8, 9, 10, 3, 5, 4, 8, 2]
+
+even = 0
+odd = 0
+for i in range(len(nums)):
+  if nums[i] % 2 == 0:
+    even+=i
+  else:
+    odd+=i
+print(abs(even-odd))"
+"nums = [5, 2, 7, 10, 3, 8, 11, 2, 4, 8, 9, 10, 3, 5, 4, 8, 2]
+
+even = 0
+odd = 0
+
+for i in range(len(nums)):
+  if nums[i] % 2 == 0:
+    even += nums[i]
+  else:
+    odd += nums[i]
+
+print(even - odd)"
+"nums = [5, 2, 7, 10, 3, 8, 11, 2, 4, 8, 9, 10, 3, 5, 4, 8, 2]
+
+even = 0
+odd = 0
+
+for i in range(len(nums)):
+  if nums[i] % 2 == 0:
+    even += 1
+  else:
+    odd += 1
+
+print(even - odd)
+"
+"stock = [3, 0, 7, 0, 12, 0]
+
+sold = 0
+
+for i in range(len(stock)):
+  if stock[i] == 0:
+    sold += 1
+
+print(""품절"",sold,""개"")
+"
+"scores = [95, 82, 68, 74, 90]
+grades = []
+
+for i in range(len(scores)):
+  if scores[i] >= 90:
+    grades.append('A')
+  elif scores[i] >= 70:
+    grades.append('B')
+  else:
+    grades.append('C')
+print(grades)"
+"names  = [""아메리카노"", ""라떼"", ""티""]
+prices = [4500, 5000, 3000]
+print(names[0], prices[0])
+print(names[1], prices[1])
+print(names[2], prices[2])"
