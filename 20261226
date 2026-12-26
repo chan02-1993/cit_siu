@@ -1,0 +1,9 @@
+menu = {"라떼": 5000, "티": 3000, "콜라": 2000}
+order = ["콜라", "라떼"]
+total = 0
+for o in order:
+    if o in menu:
+        total += menu[o]
+    else:
+        print("없는 메뉴", o)
+print(total)
