@@ -10,3 +10,4 @@
 20261205 python 중첩 반복문 별찍기
 20261212 python list
 20261219 python set, dict
+20261226 python dict
